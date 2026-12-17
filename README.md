@@ -1,43 +1,38 @@
-### Olá, eu sou Ênio Henrique
+# Olá, eu sou Ênio Henrique! 👋
 
-<div align="center">
-  <a href="https://github.com/eniohenrique">
+**Big Data Consultant · Data Engineering · Artificial Intelligence · Full Stack Development**
 
-  <div style="display: inline_block"><br>
-    <img align="center" alt="Enio-Java" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
-    <img align="center" alt="Enio-Groovy" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/groovy/groovy-original.svg">
-    <img align="center" alt="Enio-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-    <img align="center" alt="Enio-JQuery" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jquery/jquery-original.svg">
-    <img align="center" alt="Enio-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-    <img align="center" alt="Enio-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-    <img align="center" alt="Enio-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-    <img align="center" alt="Enio-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-    <img align="center" alt="Enio-MySQL" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
-  </div>
-</div
- 
-  ##
-  
-<div> 
-  <a href = "mailto:enio.henrique12@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/enio-henrique/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
- 
- 
-  
- 
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ênio%20Henrique-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enio-henrique/)
 
-<!--
-**eniohenrique/eniohenrique** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre mim | About me
 
-Here are some ideas to get you started:
+Sou formado em Análise e Desenvolvimento de Sistemas pela Impacta Tecnologia e atuo na Imexperts Brasil desde 2022, desenvolvendo e integrando soluções de Big Data, engenharia de dados, inteligência artificial e software corporativo.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tenho interesse especial em transformar desafios técnicos em soluções eficientes, escaláveis e que gerem valor. Valorizo o aprendizado contínuo, o compartilhamento de conhecimento e a colaboração.
+
+I'm a technology professional focused on data engineering, AI integration, full-stack development, and enterprise solutions. I enjoy solving problems, automating processes, and turning ideas into practical solutions.
+
+## Áreas de atuação | Areas of expertise
+
+| Área | Tecnologias e conhecimentos |
+| --- | --- |
+| Big Data & Data Engineering | Apache NiFi, Vertica, Micro Focus IDOL, ETL, data pipelines |
+| Artificial Intelligence | AI integration, media enrichment, speech transcription, facial and object recognition |
+| Back-end | Python, Java, Spring Boot, Groovy, Node.js, REST APIs |
+| Front-end | React, Next.js, JavaScript, HTML, CSS |
+| Databases | PostgreSQL, MongoDB, MySQL, Oracle, SQL, PL/SQL |
+| DevOps & Infrastructure | Kubernetes, Docker, Linux, Azure DevOps, Git, CI/CD |
+| Integration & Architecture | Microservices, Swagger/OpenAPI, S3/MinIO, automation |
+
+## Projetos públicos | Public projects
+
+- [API ViaCEP — Java](https://github.com/eniohenrique/API-ViaCEP-JAVA) — integração de API com Java.
+- [API ViaCEP — Python](https://github.com/eniohenrique/API-ViaCEP-Python) — integração de API com Python.
+- [Pomodoro Timer](https://github.com/eniohenrique/pomodoro-timer) — projeto de produtividade.
+- [Projeto TCC — Impacta](https://github.com/eniohenrique/Projeto-TCC-Faculdade-Impacta) — projeto acadêmico de conclusão de curso.
+
+## Conecte-se comigo | Let's connect
+
+📍 São Paulo, Brasil
+
+[LinkedIn](https://www.linkedin.com/in/enio-henrique/) · [GitHub Repositories](https://github.com/eniohenrique?tab=repositories)
