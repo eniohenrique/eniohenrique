@@ -33,6 +33,6 @@ I'm a technology professional focused on data engineering, AI integration, full-
 
 ## Conecte-se comigo | Let's connect
 
-📍 São Paulo, Brasil
+📍 Campinas e Região, SP, Brasil
 
 [LinkedIn](https://www.linkedin.com/in/enio-henrique/) · [GitHub Repositories](https://github.com/eniohenrique?tab=repositories)
