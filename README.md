@@ -52,9 +52,10 @@ CI/CD, deployment, troubleshooting, automation.
 
 | Projeto | Stack | O que demonstra |
 | --- | --- | --- |
+| [Data Engineering Pipeline](https://github.com/eniohenrique/data-engineering-pipeline) | Python, SQLite, Docker, CI | ETL, qualidade de dados, idempotência e auditoria |
 | [Pomodoro Timer](https://github.com/eniohenrique/pomodoro-timer) · [Demo](https://eniohenrique.github.io/pomodoro-timer/) | React, TypeScript, Vite | Aplicação de produtividade e histórico de ciclos |
 | [API ViaCEP — Java](https://github.com/eniohenrique/API-ViaCEP-JAVA) | Java, Gson, SQLite | Integração HTTP/JSON e JDBC |
-| [API ViaCEP — Python](https://github.com/eniohenrique/API-ViaCEP-Python) | Python, Requests, SQLite | Consumo de API REST e persistência |
+| [API ViaCEP — Python](https://github.com/eniohenrique/API-ViaCEP-Python) | Python, SQLite | Integração REST, persistência e testes automatizados |
 | [TCC — Impacta](https://github.com/eniohenrique/Projeto-TCC-Faculdade-Impacta) | Python, Flask | Acervo acadêmico de proposta de agendamento |
 | [Jogos em Java](https://github.com/eniohenrique/Jogos-Java) | Java, Swing | Fundamentos, lógica e matrizes |
 | [Jogo de digitação](https://github.com/eniohenrique/Jogos-JQuery) | jQuery, Node.js | Exercício de interface e integração web |
