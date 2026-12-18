@@ -6,6 +6,8 @@
 
 📍 Campinas e Região, SP, Brasil
 
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://enio-henrique-portfolio.enio-henrique12.chatgpt.site)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enio-henrique/) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/eniohenrique)
 
 </div>
@@ -52,10 +54,10 @@ CI/CD, deployment, troubleshooting, automation.
 
 | Projeto | Stack | O que demonstra |
 | --- | --- | --- |
-| [Data Engineering Pipeline](https://github.com/eniohenrique/data-engineering-pipeline) | Python, SQLite, Docker, CI | ETL, qualidade de dados, idempotência e auditoria |
-| [AI Video Analytics](https://github.com/eniohenrique/ai-video-analytics) | Python, FFmpeg, Whisper/YOLO opcionais | Metadados de mídia, inferência local e relatórios JSON |
-| [Cloud & Microservices Lab](https://github.com/eniohenrique/cloud-microservices-lab) | Python, Docker, Kubernetes | Gateway, timeout, retentativas e rastreabilidade |
-| [Full Stack Management System](https://github.com/eniohenrique/full-stack-management-system) | FastAPI, JavaScript, SQLite | Painel, API REST, autenticação e permissões |
+| [Data Engineering Pipeline](https://github.com/eniohenrique/data-engineering-pipeline) · [Demo](https://enio-henrique-portfolio.enio-henrique12.chatgpt.site/demo.html?project=data) | Python, SQLite, Docker, CI | ETL, qualidade de dados, idempotência e auditoria |
+| [AI Video Analytics](https://github.com/eniohenrique/ai-video-analytics) · [Demo](https://enio-henrique-portfolio.enio-henrique12.chatgpt.site/demo.html?project=video) | Python, FFmpeg, Whisper/YOLO opcionais | Metadados de mídia, inferência local e relatórios JSON |
+| [Cloud & Microservices Lab](https://github.com/eniohenrique/cloud-microservices-lab) · [Demo](https://enio-henrique-portfolio.enio-henrique12.chatgpt.site/demo.html?project=cloud) | Python, Docker, Kubernetes | Gateway, timeout, retentativas e rastreabilidade |
+| [Full Stack Management System](https://github.com/eniohenrique/full-stack-management-system) · [Demo](https://enio-henrique-portfolio.enio-henrique12.chatgpt.site/demo.html?project=desk) | FastAPI, JavaScript, SQLite | Painel, API REST, autenticação e permissões |
 | [Pomodoro Timer](https://github.com/eniohenrique/pomodoro-timer) · [Demo](https://eniohenrique.github.io/pomodoro-timer/) | React, TypeScript, Vite | Aplicação de produtividade e histórico de ciclos |
 | [API ViaCEP — Java](https://github.com/eniohenrique/API-ViaCEP-JAVA) | Java, Gson, SQLite | Integração HTTP/JSON e JDBC |
 | [API ViaCEP — Python](https://github.com/eniohenrique/API-ViaCEP-Python) | Python, SQLite | Integração REST, persistência e testes automatizados |
