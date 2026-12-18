@@ -53,6 +53,9 @@ CI/CD, deployment, troubleshooting, automation.
 | Projeto | Stack | O que demonstra |
 | --- | --- | --- |
 | [Data Engineering Pipeline](https://github.com/eniohenrique/data-engineering-pipeline) | Python, SQLite, Docker, CI | ETL, qualidade de dados, idempotência e auditoria |
+| [AI Video Analytics](https://github.com/eniohenrique/ai-video-analytics) | Python, FFmpeg, Whisper/YOLO opcionais | Metadados de mídia, inferência local e relatórios JSON |
+| [Cloud & Microservices Lab](https://github.com/eniohenrique/cloud-microservices-lab) | Python, Docker, Kubernetes | Gateway, timeout, retentativas e rastreabilidade |
+| [Full Stack Management System](https://github.com/eniohenrique/full-stack-management-system) | FastAPI, JavaScript, SQLite | Painel, API REST, autenticação e permissões |
 | [Pomodoro Timer](https://github.com/eniohenrique/pomodoro-timer) · [Demo](https://eniohenrique.github.io/pomodoro-timer/) | React, TypeScript, Vite | Aplicação de produtividade e histórico de ciclos |
 | [API ViaCEP — Java](https://github.com/eniohenrique/API-ViaCEP-JAVA) | Java, Gson, SQLite | Integração HTTP/JSON e JDBC |
 | [API ViaCEP — Python](https://github.com/eniohenrique/API-ViaCEP-Python) | Python, SQLite | Integração REST, persistência e testes automatizados |
